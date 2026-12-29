@@ -185,7 +185,7 @@ if (document.querySelector('.projects-swiper')) {
         slidesPerView: 1,
         spaceBetween: 30,
         loop: true,
-        autoHeight: true,
+        autoHeight: false,
         grabCursor: true,
         speed: 600,
         mousewheel: {
